@@ -2,7 +2,7 @@
 publish: true
 title: Gestalt
 created: 2026-10-29T16:27:45.426Z
-modified: 2026-11-24T09:15:17.040Z
+modified: 2026-12-04T16:58:16.688Z
 ---
 
 (noun)
@@ -32,13 +32,13 @@ Thoughts? Comments? Suggestions? Please check out this [Feedback Form](https://f
 # What's New?
 
 [[Changelog|Full Changelog Here]]
-**2026-Nov-24:**
+**2026-Dec-05:**
 
-- Added Circles
-- Added Trigonometric Function Quick Reference Sheet
-- Added Molecular Geometry
-- Removed Energy Drinks
+- Added Intermolecular Forces
+- Added Conic Sections
+- Added Angular Kinematics and Dynamics (note pending)
 - Removed Sanity
+- Changed to folder/branching environment
 
 # What's Next?
 

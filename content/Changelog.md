@@ -1,3 +1,20 @@
+# 2026-Dec-05
+
+## Added
+
+- Conic Sections
+- Angular Kinematics
+- Angular Dynamics
+- Intermolecular Forces
+
+## Removed
+
+- Sanity
+
+## Changed
+
+- Folder Environment
+
 # 2026-Nov-24
 
 ## Added
