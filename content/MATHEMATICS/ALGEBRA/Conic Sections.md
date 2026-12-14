@@ -372,7 +372,7 @@ Parts of an Hyperbola:
 | Orientation |     Vertices     |    Covertices    |       Foci       |            Endpoints of Latera Recta             |           Asymptotes           |
 | ----------- | :--------------: | :--------------: | :--------------: | :----------------------------------------------: | :----------------------------: |
 | Horizontal  | ${}(h\pm a,k){}$ | ${}(h,k\pm b){}$ | ${}(h\pm c,k){}$ | ${}\left( h\pm c,k\pm \frac{b^{2}}{a} \right){}$ | ${}y-k=\pm \frac{b}{a}(x-h){}$ |
-| Vertical    | ${}(h,k\pm a){}$ | ${}(h,k\pm b){}$ | ${}(h,k\pm c){}$ | ${}\left( h\pm \frac{b^{2}}{a},k\pm c \right){}$ | ${}y-k=\pm \frac{a}{b}(x-h){}$ |
+| Vertical    | ${}(h,k\pm a){}$ | ${}(h\pm b,k){}$ | ${}(h,k\pm c){}$ | ${}\left( h\pm \frac{b^{2}}{a},k\pm c \right){}$ | ${}y-k=\pm \frac{a}{b}(x-h){}$ |
 
 Length of Latera Recta${}=\frac{2b^{2}}{a}{}$
 Length of Transverse Axis${}=2a{}$
